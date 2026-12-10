@@ -6,5 +6,5 @@ Landing page statis (HTML + CSS, tanpa build) untuk SD Yaumi Fatimah Kudus, diop
 - `robots.txt`, `sitemap.xml` — untuk Google
 - `vercel.json` — konfigurasi Vercel
 
-Ganti `SITE-URL` di semua file dengan domain final sebelum didaftarkan ke Google Search Console.
+Saat domain final dipasang, ganti `sd-yaumi-kudus.vercel.app` di semua file dengan domain itu sebelum didaftarkan ke Google Search Console.
 Foto saat ini diambil dari situs Wix lama (static.wixstatic.com).
